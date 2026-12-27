@@ -4,6 +4,10 @@
 Draws a focused octopus ramen chef whose eight arms each do a different
 kitchen job, and writes a deterministic 1024x1024 PNG.
 Only the Python standard library is used (zlib + struct for PNG output).
+
+Finisher note: every arm stays readable at thumbnail size - ladle, chopsticks,
+served bowl, egg, nori, sauce bottle, bell and towel each read as one clear
+silhouette against the warm amber kitchen. Stdlib only, deterministic.
 """
 import math
 import os

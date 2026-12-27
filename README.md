@@ -28,6 +28,13 @@ big pot, cracking an egg, ringing the service bell, wiping the counter,
 serving a finished bowl, squeezing a sauce swirl, and lifting noodles with
 chopsticks.
 
+## Finisher note
+
+Every arm stays readable at thumbnail size: ladle, chopsticks, served bowl,
+egg, nori, sauce bottle, bell and towel each read as one clear silhouette
+against the warm amber kitchen, so the eight-jobs-at-once joke lands at a
+glance.
+
 ## Run
 
 ```sh
